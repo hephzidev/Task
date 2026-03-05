@@ -1,0 +1,20 @@
+.division{
+    background-color: rgb(197, 213, 162);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myinput{
+    padding: 20px;
+}
+.btn{
+    padding: 20px;
+}
+.head{
+    color: red;
+}
+.default{
+    color: darkcyan;
+}

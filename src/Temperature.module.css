@@ -1,0 +1,22 @@
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+button{
+   margin: 10px;
+   border-radius: 15px;
+}
+
+input{
+    background-color: azure;
+    border-radius: 5px;
+}
+.default{
+    color: rgb(82, 145, 113);
+}
+.freezing{
+    color: red;
+}
+

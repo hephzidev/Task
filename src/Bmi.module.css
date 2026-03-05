@@ -1,0 +1,18 @@
+.box{
+    height: 100%;
+    background-color: rgb(170, 223, 205);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input{
+    padding: 20px;
+}
+.btn{
+    padding: 20px;
+    background-color: aliceblue;
+}
+.boxone{
+   padding: 20px;
+}

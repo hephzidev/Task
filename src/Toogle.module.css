@@ -1,0 +1,22 @@
+.task{
+    height: 100vh;
+}
+
+.taskheading{
+    height: 150px;
+    background-color:blue ;
+    display: flex;
+    justify-content: center;
+    color: white;
+    align-items: center;
+   
+}
+.taskadd{
+    padding: 50px;
+    display: flex;
+    gap: 20px;
+}  
+.containerbody{
+    height: 200px;
+    border-radius: 2px black solid;
+}  

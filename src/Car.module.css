@@ -1,0 +1,19 @@
+.main{
+    height: 100vh;
+    display: flex;
+    background-color: bisque;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    background-color: rgba(225, 178, 117, 0.833);
+    border-radius: 20px;
+    padding: 20px;
+}
+.three{
+    color: rgba(227, 0, 30, 0.695);
+}
+.submain{
+    padding: 20px;
+}
